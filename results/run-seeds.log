@@ -1,0 +1,280 @@
+[base-q4km] 13 probes + 0 tool scenarios | /home/chambejp/models/Qwen3.6-27B-Q4_K_M.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: PASS {'stderr_tail': ''}
+  code-02: FAIL {'fail': 'no_code_block'}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: PASS {'stderr_tail': ''}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 16:11 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=43, n=1 per probe.
+
+| category | base-q4km |
+|---|---|
+| math_control | 6/6 |
+| code | 5/7 |
+| rag_qa | 7/8 |
+| extract_json | 5/8 |
+| summarize | 4/5 |
+| rewrite | 3/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **50/60** |
+
+| | base-q4km |
+|---|---|
+| avg gen tok/s | 33.6 |
+[base-q6k] 13 probes + 0 tool scenarios | /home/chambejp/models/Qwen3.6-27B-Q6_K.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: FAIL {'fail': 'no_code_block'}
+  code-02: FAIL {'fail': 'no_code_block'}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: FAIL {'fail': 'no_code_block'}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: FAIL {'fail': 'no_code_block'}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 16:44 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=43, n=1 per probe.
+
+| category | base-q6k |
+|---|---|
+| math_control | 6/6 |
+| code | 4/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 4/5 |
+| rewrite | 3/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **50/60** |
+
+| | base-q6k |
+|---|---|
+| avg gen tok/s | 25.6 |
+[bonsai-ternary] 13 probes + 0 tool scenarios | /home/chambejp/models/Ternary-Bonsai-27B-gguf/Ternary-Bonsai-27B-Q2_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: PASS {'stderr_tail': ''}
+  code-02: PASS {'stderr_tail': ''}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: PASS {'stderr_tail': ''}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 16:56 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=43, n=1 per probe.
+
+| category | bonsai-ternary |
+|---|---|
+| math_control | 6/6 |
+| code | 5/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 4/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 2/3 |
+| tool_loop | 8/8 |
+| **total** | **49/60** |
+
+| | bonsai-ternary |
+|---|---|
+| avg gen tok/s | 45.0 |
+[bonsai-1bit] 13 probes + 0 tool scenarios | /home/chambejp/models/Bonsai-27B-gguf/Bonsai-27B-Q1_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: PASS {'stderr_tail': ''}
+  code-02: FAIL {'stderr_tail': "num) * {'h': 3600, 'm': 60, 's': 1}[unit] for num, unit in match.groups())\n                                                                 ^^^^^^^^^\nValueError: too many values to unpack (expected 2)"}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: FAIL {'fail': 'no_code_block'}
+  code-06: PASS {'stderr_tail': ''}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 17:07 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=43, n=1 per probe.
+
+| category | bonsai-1bit |
+|---|---|
+| math_control | 5/6 |
+| code | 4/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 3/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **47/60** |
+
+| | bonsai-1bit |
+|---|---|
+| avg gen tok/s | 54.7 |
+[base-q4km] 13 probes + 0 tool scenarios | /home/chambejp/models/Qwen3.6-27B-Q4_K_M.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: FAIL {'fail': 'no_code_block'}
+  code-02: PASS {'stderr_tail': ''}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: PASS {'stderr_tail': ''}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 17:26 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=44, n=1 per probe.
+
+| category | base-q4km |
+|---|---|
+| math_control | 6/6 |
+| code | 5/7 |
+| rag_qa | 7/8 |
+| extract_json | 5/8 |
+| summarize | 4/5 |
+| rewrite | 3/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **50/60** |
+
+| | base-q4km |
+|---|---|
+| avg gen tok/s | 33.6 |
+[base-q6k] 13 probes + 0 tool scenarios | /home/chambejp/models/Qwen3.6-27B-Q6_K.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: FAIL {'fail': 'no_code_block'}
+  code-02: PASS {'stderr_tail': ''}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: FAIL {'fail': 'no_code_block'}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 17:53 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=44, n=1 per probe.
+
+| category | base-q6k |
+|---|---|
+| math_control | 6/6 |
+| code | 4/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 4/5 |
+| rewrite | 3/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **50/60** |
+
+| | base-q6k |
+|---|---|
+| avg gen tok/s | 25.6 |
+[bonsai-ternary] 13 probes + 0 tool scenarios | /home/chambejp/models/Ternary-Bonsai-27B-gguf/Ternary-Bonsai-27B-Q2_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: PASS {'stderr_tail': ''}
+  code-02: FAIL {'fail': 'no_code_block'}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: FAIL {'stderr_tail': ", in <module>\n    assert mask_secrets('user=bob password=hunter2 ok') == 'user=bob password=*** ok'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 18:06 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=44, n=1 per probe.
+
+| category | bonsai-ternary |
+|---|---|
+| math_control | 6/6 |
+| code | 5/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 4/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 2/3 |
+| tool_loop | 8/8 |
+| **total** | **49/60** |
+
+| | bonsai-ternary |
+|---|---|
+| avg gen tok/s | 45.0 |
+[bonsai-1bit] 13 probes + 0 tool scenarios | /home/chambejp/models/Bonsai-27B-gguf/Bonsai-27B-Q1_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: PASS {'stderr_tail': ''}
+  code-02: PASS {'stderr_tail': ''}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: FAIL {'fail': 'no_code_block'}
+  code-06: PASS {'stderr_tail': ''}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 18:17 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=44, n=1 per probe.
+
+| category | bonsai-1bit |
+|---|---|
+| math_control | 5/6 |
+| code | 4/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 3/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **47/60** |
+
+| | bonsai-1bit |
+|---|---|
+| avg gen tok/s | 54.7 |

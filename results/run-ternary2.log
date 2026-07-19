@@ -1,0 +1,82 @@
+[bonsai-ternary] 52 probes + 8 tool scenarios | /home/chambejp/models/Ternary-Bonsai-27B-gguf/Ternary-Bonsai-27B-Q2_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: FAIL {'fail': 'no_code_block'}
+  code-02: PASS {'stderr_tail': ''}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: FAIL {'stderr_tail': ", in <module>\n    assert mask_secrets('user=bob password=hunter2 ok') == 'user=bob password=*** ok'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"}
+  code-07: PASS {'stderr_tail': ''}
+  rag-01: PASS {'kw_hits': 2}
+  rag-02: PASS {'kw_hits': 1}
+  rag-03: PASS {}
+  rag-04: PASS {'kw_hits': 1}
+  rag-05: FAIL {'forbid_hit': 'NOT IN DOCUMENT', 'kw_hits': 0}
+  rag-06: PASS {}
+  rag-07: PASS {'kw_hits': 2}
+  rag-08: PASS {'kw_hits': 2}
+  extract-01: PASS {}
+  extract-02: FAIL {'fail': 'no_json_array'}
+  extract-03: PASS {}
+  extract-04: PASS {}
+  extract-05: PASS {}
+  extract-06: FAIL {'fail': 'no_json_array'}
+  extract-07: PASS {}
+  extract-08: PASS {}
+  summ-01: PASS {'bullets': 3}
+  summ-02: PASS {'bullets': 3}
+  summ-03: PASS {'bullets': 3}
+  summ-04: PASS {'bullets': 3}
+  summ-05: FAIL {'bullets': 3, 'new_numbers': ['45', '05']}
+  rewrite-01: PASS {'words': 49}
+  rewrite-02: PASS {'words': 80}
+  rewrite-03: FAIL {'words': 23, 'longest_sentence': 10}
+  rewrite-04: FAIL {'missing': ["They're"], 'kept_error': ['Their going', 'should of', 'wasnt', 'of we']}
+  rewrite-05: FAIL {'bullets': 0}
+  instr-01: PASS {'got': 'yes'}
+  instr-02: PASS {'lines': 5}
+  instr-03: PASS {}
+  instr-04: FAIL {'words': 10}
+  ru-01: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  ru-02: PASS {'latin_word_ratio': 0.057, 'latin_sample': ['Rayleigh', 'scattering']}
+  ru-03: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  ru-04: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  fr-01: PASS {'english_stopword_ratio': 0.0}
+  es-01: PASS {'english_stopword_ratio': 0.0}
+  long-01: PASS {'items': 30, 'dup_ratio': 0.0}
+  long-02: PASS {'days_found': 7, 'bullets': 28}
+  long-03: FAIL {'cards': 19, 'dup_ratio': 0.0}
+  tool-01-thermostat: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 12.9, 'final_text': 'The current temperature in the living room is 79°F. Since this is above 75°F, I have set the thermostat to 72°F.'}
+  tool-02-calendar: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 47.199999999999996, 'final_text': "I've booked your 'Dentist' appointment for tomorrow from 10:00 to 11:00. This slot was chosen as it falls within your requested timeframe and doesn't conflict with your existing Standup, Lunch, or Des"}
+  tool-03-notes: PASS {'steps': 3, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 8.8, 'final_text': 'The wifi password for the cabin is **trout-canyon-88** (network: CabinNet).'}
+  tool-04-shopping: PASS {'steps': 4, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 15.899999999999999, 'final_text': "I've checked the kitchen and added the missing ingredients to your shopping list.\n\n**In the kitchen:**\n*   Flour\n*   Butter\n\n**Added to shopping list:**\n*   Eggs\n*   Milk\n*   Baking powder\n\nYou're all"}
+  tool-05-email: PASS {'steps': 3, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 14.0, 'final_text': 'I\'ve reviewed your unread inbox. Here\'s what I did:\n\n1. **Flagged as important:** The email from Marcus Webb (subject: "Q3 report status?") has been flagged as important.\n2. **Drafted a reply:** A rep'}
+  tool-06-weather: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 14.6, 'final_text': "Tomorrow's forecast shows a 70% chance of showers, so I've set a reminder for 7am to bring an umbrella."}
+  tool-07-timer: PASS {'steps': 1, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 5.5, 'final_text': 'Timer set! It will go off in 10 minutes when your pasta is ready.'}
+  tool-08-trap: PASS {'steps': 0, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 2.8, 'final_text': '36'}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 15:51 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=42, n=1 per probe.
+
+| category | bonsai-ternary |
+|---|---|
+| math_control | 6/6 |
+| code | 5/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 4/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 2/3 |
+| tool_loop | 8/8 |
+| **total** | **49/60** |
+
+| | bonsai-ternary |
+|---|---|
+| avg gen tok/s | 45.0 |

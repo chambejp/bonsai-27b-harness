@@ -1,0 +1,22 @@
+[bonsai-ternary] 18 probes + 2 tool scenarios | /home/chambejp/models/Ternary-Bonsai-27B-gguf/Ternary-Bonsai-27B-Q2_0.gguf
+Traceback (most recent call last):
+  File "/bulk/company/harness/bonsai-27b/run_harness.py", line 639, in <module>
+    main()
+  File "/bulk/company/harness/bonsai-27b/run_harness.py", line 634, in main
+    run_model(name, cfg, probes)
+  File "/bulk/company/harness/bonsai-27b/run_harness.py", line 536, in run_model
+    with Server(cfg["gguf"]), open(outpath, "a") as out:
+  File "/bulk/company/harness/bonsai-27b/run_harness.py", line 85, in __enter__
+    raise RuntimeError(f"llama-server exited early (code {self.proc.returncode}); see server-current.log")
+RuntimeError: llama-server exited early (code 1); see server-current.log
+[bonsai-1bit] 18 probes + 2 tool scenarios | /home/chambejp/models/Bonsai-27B-gguf/Bonsai-27B-Q1_0.gguf
+Traceback (most recent call last):
+  File "/bulk/company/harness/bonsai-27b/run_harness.py", line 639, in <module>
+    main()
+  File "/bulk/company/harness/bonsai-27b/run_harness.py", line 634, in main
+    run_model(name, cfg, probes)
+  File "/bulk/company/harness/bonsai-27b/run_harness.py", line 536, in run_model
+    with Server(cfg["gguf"]), open(outpath, "a") as out:
+  File "/bulk/company/harness/bonsai-27b/run_harness.py", line 85, in __enter__
+    raise RuntimeError(f"llama-server exited early (code {self.proc.returncode}); see server-current.log")
+RuntimeError: llama-server exited early (code 1); see server-current.log

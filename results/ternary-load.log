@@ -1,0 +1,28 @@
+0.00.015.265 I log_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.015.269 I device_info:
+0.00.391.231 I   - CUDA0   : Tesla V100-PCIE-32GB (32494 MiB, 31552 MiB free)
+0.00.391.252 I   - CPU     : Intel(R) Xeon(R) CPU E5-2683 v4 @ 2.10GHz (128794 MiB, 128794 MiB free)
+0.00.391.385 I system_info: n_threads = 32 (n_threads_batch = 32) / 64 | CUDA : ARCHS = 610,700 | USE_GRAPHS = 1 | PEER_MAX_BATCH_SIZE = 128 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.391.393 I srv  llama_server: n_parallel is set to auto, using n_parallel = 4 and kv_unified = true
+0.00.391.437 I srv          init: running without SSL
+0.00.391.501 I srv          init: using 63 threads for HTTP server
+0.00.391.501 I srv          init: The UI is disabled
+0.00.391.502 I srv          init: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.391.754 I srv         start: binding port with default address family
+0.00.393.151 I srv  llama_server: loading model
+0.00.393.170 I srv    load_model: loading model '/home/chambejp/models/Ternary-Bonsai-27B-gguf/Ternary-Bonsai-27B-PQ2_0.gguf'
+0.00.393.292 I common_init_result: fitting params to device memory ...
+0.00.393.293 I common_init_result: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+0.00.534.653 E gguf_init_from_reader: tensor 'output.weight' has invalid ggml type 142. should be in [0, 43)
+0.00.534.658 E gguf_init_from_reader: failed to read tensor info
+0.00.542.810 E llama_model_load: error loading model: llama_model_loader: failed to load model from /home/chambejp/models/Ternary-Bonsai-27B-gguf/Ternary-Bonsai-27B-PQ2_0.gguf
+0.00.542.821 E llama_model_load_from_file_impl: failed to load model
+0.00.542.880 E common_fit_params: encountered an error while trying to fit params to free device memory: failed to load model
+0.00.657.917 E gguf_init_from_reader: tensor 'output.weight' has invalid ggml type 142. should be in [0, 43)
+0.00.657.922 E gguf_init_from_reader: failed to read tensor info
+0.00.664.439 E llama_model_load: error loading model: llama_model_loader: failed to load model from /home/chambejp/models/Ternary-Bonsai-27B-gguf/Ternary-Bonsai-27B-PQ2_0.gguf
+0.00.664.443 E llama_model_load_from_file_impl: failed to load model
+0.00.664.452 E common_init_from_params: failed to load model '/home/chambejp/models/Ternary-Bonsai-27B-gguf/Ternary-Bonsai-27B-PQ2_0.gguf'
+0.00.664.460 E srv    load_model: failed to load model, '/home/chambejp/models/Ternary-Bonsai-27B-gguf/Ternary-Bonsai-27B-PQ2_0.gguf'
+0.00.664.462 I srv    operator(): operator(): cleaning up before exit...
+0.00.671.273 E srv  llama_server: exiting due to model loading error

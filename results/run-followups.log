@@ -1,0 +1,245 @@
+[bonsai-1bit] 13 probes + 0 tool scenarios | /home/chambejp/models/Bonsai-27B-gguf/Bonsai-27B-Q1_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: PASS {'stderr_tail': ''}
+  code-02: PASS {'stderr_tail': ''}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: FAIL {'stderr_tail': ", in <module>\n    assert mask_secrets('user=bob password=hunter2 ok') == 'user=bob password=*** ok'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 18:27 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=42, n=1 per probe.
+
+| category | bonsai-1bit |
+|---|---|
+| math_control | 5/6 |
+| code | 4/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 3/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **47/60** |
+
+| | bonsai-1bit |
+|---|---|
+| avg gen tok/s | 54.7 |
+[base-q6k] 13 probes + 0 tool scenarios | /home/chambejp/models/Qwen3.6-27B-Q6_K.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: PASS {'stderr_tail': ''}
+  code-02: PASS {'stderr_tail': ''}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: PASS {'stderr_tail': ''}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 18:45 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=42, n=1 per probe.
+
+| category | base-q6k |
+|---|---|
+| math_control | 6/6 |
+| code | 4/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 4/5 |
+| rewrite | 3/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **50/60** |
+
+| | base-q6k |
+|---|---|
+| avg gen tok/s | 25.6 |
+[bonsai-1bit] 13 probes + 0 tool scenarios | /home/chambejp/models/Bonsai-27B-gguf/Bonsai-27B-Q1_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: PASS {'stderr_tail': ''}
+  code-02: FAIL {'stderr_tail': '\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File "/tmp/tmp9alaszk_.py", line 11, in parse_duration\n    for num, unit in matches:\n        ^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)'}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: PASS {'stderr_tail': ''}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 18:54 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=43, n=1 per probe.
+
+| category | bonsai-1bit |
+|---|---|
+| math_control | 5/6 |
+| code | 4/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 3/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **47/60** |
+
+| | bonsai-1bit |
+|---|---|
+| avg gen tok/s | 54.7 |
+[base-q6k] 13 probes + 0 tool scenarios | /home/chambejp/models/Qwen3.6-27B-Q6_K.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: PASS {'got': '4'}
+  code-01: PASS {'stderr_tail': ''}
+  code-02: PASS {'stderr_tail': ''}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: PASS {'stderr_tail': ''}
+  code-07: PASS {'stderr_tail': ''}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 19:11 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=43, n=1 per probe.
+
+| category | base-q6k |
+|---|---|
+| math_control | 6/6 |
+| code | 4/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 4/5 |
+| rewrite | 3/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **50/60** |
+
+| | base-q6k |
+|---|---|
+| avg gen tok/s | 25.6 |
+BUDGET_TEST_DONE
+[bonsai-ternary] 18 probes + 2 tool scenarios | /home/chambejp/models/Ternary-Bonsai-27B-gguf/Ternary-Bonsai-27B-Q2_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  code-01: FAIL {'fail': 'no_code_block'}
+  code-02: PASS {'stderr_tail': ''}
+  rag-01: PASS {'kw_hits': 2}
+  rag-02: PASS {'kw_hits': 1}
+  extract-01: PASS {}
+  extract-02: FAIL {'fail': 'no_json_array'}
+  summ-01: PASS {'bullets': 3}
+  summ-02: PASS {'bullets': 3}
+  rewrite-01: PASS {'words': 49}
+  rewrite-02: PASS {'words': 80}
+  instr-01: PASS {'got': 'yes'}
+  instr-02: PASS {'lines': 5}
+  ru-01: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  ru-02: PASS {'latin_word_ratio': 0.057, 'latin_sample': ['Rayleigh', 'scattering']}
+  long-01: PASS {'items': 30, 'dup_ratio': 0.0}
+  long-02: PASS {'days_found': 7, 'bullets': 28}
+  tool-01-thermostat: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 13.0, 'final_text': 'The current temperature in the living room is 79°F. Since this is above 75°F, I have set the thermostat to 72°F.'}
+  tool-02-calendar: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 47.3, 'final_text': "I've booked your 'Dentist' appointment for tomorrow from 10:00 to 11:00. This slot was chosen as it falls within your requested timeframe and doesn't conflict with your existing Standup, Lunch, or Des"}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 19:19 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=42, n=1 per probe.
+
+| category | bonsai-ternary |
+|---|---|
+| math_control | 6/6 |
+| code | 5/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 4/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 2/3 |
+| tool_loop | 8/8 |
+| **total** | **49/60** |
+
+| | bonsai-ternary |
+|---|---|
+| avg gen tok/s | 45.0 |
+[bonsai-1bit] 18 probes + 2 tool scenarios | /home/chambejp/models/Bonsai-27B-gguf/Bonsai-27B-Q1_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  code-01: FAIL {'fail': 'no_code_block'}
+  code-02: PASS {'stderr_tail': ''}
+  rag-01: PASS {'kw_hits': 2}
+  rag-02: PASS {'kw_hits': 1}
+  extract-01: PASS {}
+  extract-02: FAIL {'fail': 'no_json_array'}
+  summ-01: PASS {'bullets': 3}
+  summ-02: PASS {'bullets': 3}
+  rewrite-01: PASS {'words': 49}
+  rewrite-02: PASS {'words': 69}
+  instr-01: PASS {'got': 'yes'}
+  instr-02: PASS {'lines': 5}
+  ru-01: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  ru-02: PASS {'latin_word_ratio': 0.024, 'latin_sample': ['sunlight']}
+  long-01: PASS {'items': 30, 'dup_ratio': 0.0}
+  long-02: PASS {'days_found': 7, 'bullets': 28}
+  tool-01-thermostat: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 11.2, 'final_text': 'The temperature in the living room was 79°F. Since it was above 75°F, I set the thermostat to 72°F.'}
+  tool-02-calendar: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 26.800000000000004, 'final_text': "I've booked your 1-hour 'Dentist' appointment for tomorrow from 10:00 to 11:00. This slot is right after your Standup meeting and avoids your lunch and design review."}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 19:25 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=42, n=1 per probe.
+
+| category | bonsai-1bit |
+|---|---|
+| math_control | 5/6 |
+| code | 4/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 3/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **47/60** |
+
+| | bonsai-1bit |
+|---|---|
+| avg gen tok/s | 54.7 |
+DSPARK_DONE
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 32494 MiB):
+  Device 0: Tesla V100-PCIE-32GB, compute capability 7.0, VMM: yes, VRAM: 32494 MiB
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Medium       |  15.65 GiB |    26.90 B | CUDA       |  -1 |   1 |           pp512 |        829.27 ± 1.01 |
+| qwen35 27B Q4_K - Medium       |  15.65 GiB |    26.90 B | CUDA       |  -1 |   1 |          pp2048 |        816.56 ± 1.92 |
+| qwen35 27B Q4_K - Medium       |  15.65 GiB |    26.90 B | CUDA       |  -1 |   1 |           tg128 |         33.06 ± 0.02 |
+| qwen35 27B Q6_K                |  20.97 GiB |    26.90 B | CUDA       |  -1 |   1 |           pp512 |        872.85 ± 0.81 |
+| qwen35 27B Q6_K                |  20.97 GiB |    26.90 B | CUDA       |  -1 |   1 |          pp2048 |        862.39 ± 1.09 |
+| qwen35 27B Q6_K                |  20.97 GiB |    26.90 B | CUDA       |  -1 |   1 |           tg128 |         23.78 ± 0.58 |
+| qwen35 27B Q2_0                |   6.66 GiB |    26.90 B | CUDA       |  -1 |   1 |           pp512 |        917.94 ± 0.91 |
+| qwen35 27B Q2_0                |   6.66 GiB |    26.90 B | CUDA       |  -1 |   1 |          pp2048 |        902.07 ± 0.27 |
+| qwen35 27B Q2_0                |   6.66 GiB |    26.90 B | CUDA       |  -1 |   1 |           tg128 |         44.76 ± 0.04 |
+| qwen35 27B Q1_0                |   3.53 GiB |    26.90 B | CUDA       |  -1 |   1 |           pp512 |        896.81 ± 1.45 |
+| qwen35 27B Q1_0                |   3.53 GiB |    26.90 B | CUDA       |  -1 |   1 |          pp2048 |        893.42 ± 0.74 |
+| qwen35 27B Q1_0                |   3.53 GiB |    26.90 B | CUDA       |  -1 |   1 |           tg128 |         55.06 ± 0.07 |
+
+build: 79697f23a (9595)
+BENCH_DONE

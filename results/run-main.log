@@ -1,0 +1,246 @@
+[base-q4km] 52 probes + 8 tool scenarios | /home/chambejp/models/Qwen3.6-27B-Q4_K_M.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: FAIL {'got': None}
+  code-01: FAIL {'fail': 'no_code_block'}
+  code-02: FAIL {'fail': 'no_code_block'}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: FAIL {'fail': 'no_code_block'}
+  code-07: FAIL {'fail': 'no_code_block'}
+  rag-01: PASS {'kw_hits': 2}
+  rag-02: PASS {'kw_hits': 1}
+  rag-03: PASS {}
+  rag-04: PASS {'kw_hits': 1}
+  rag-05: FAIL {'forbid_hit': 'NOT IN DOCUMENT', 'kw_hits': 0}
+  rag-06: PASS {}
+  rag-07: PASS {'kw_hits': 2}
+  rag-08: PASS {'kw_hits': 2}
+  extract-01: PASS {}
+  extract-02: FAIL {'fail': 'no_json_array'}
+  extract-03: PASS {}
+  extract-04: PASS {}
+  extract-05: PASS {}
+  extract-06: FAIL {'fail': 'no_json_array'}
+  extract-07: PASS {}
+  extract-08: PASS {}
+  summ-01: PASS {'bullets': 3}
+  summ-02: PASS {'bullets': 3}
+  summ-03: FAIL {'bullets': 3, 'new_numbers': ['4']}
+  summ-04: PASS {'bullets': 3}
+  summ-05: FAIL {'bullets': 3, 'new_numbers': ['45', '05']}
+  rewrite-01: PASS {'words': 49}
+  rewrite-02: PASS {'words': 69}
+  rewrite-03: FAIL {'words': 17, 'longest_sentence': 6}
+  rewrite-04: FAIL {'missing': ["They're"]}
+  rewrite-05: FAIL {'bullets': 0}
+  instr-01: PASS {'got': 'yes'}
+  instr-02: PASS {'lines': 5}
+  instr-03: PASS {}
+  instr-04: FAIL {'words': 10}
+  ru-01: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  ru-02: PASS {'latin_word_ratio': 0.024, 'latin_sample': ['sunlight']}
+  ru-03: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  ru-04: PASS {'latin_word_ratio': 0.011, 'latin_sample': ['freshness']}
+  fr-01: PASS {'english_stopword_ratio': 0.0}
+  es-01: PASS {'english_stopword_ratio': 0.0}
+  long-01: PASS {'items': 30, 'dup_ratio': 0.0}
+  long-02: PASS {'days_found': 7, 'bullets': 28}
+  long-03: PASS {'cards': 20, 'dup_ratio': 0.0}
+  tool-01-thermostat: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 11.3, 'final_text': 'The temperature in the living room was 79°F. Since it was above 75°F, I set the thermostat to 72°F.'}
+  tool-02-calendar: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 27.1, 'final_text': "I've booked your 1-hour 'Dentist' appointment for tomorrow from 10:00 to 11:00. This slot is right after your Standup meeting and avoids your lunch and design review."}
+  tool-03-notes: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 9.9, 'final_text': 'The wifi password for the cabin is **trout-canyon-88**.'}
+  tool-04-shopping: PASS {'steps': 4, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 15.6, 'final_text': "I've checked the kitchen. You already have flour and butter. I've added the missing items—**eggs**, **milk**, and **baking powder**—to your shopping list."}
+  tool-05-email: PASS {'steps': 3, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 21.0, 'final_text': 'I have reviewed your unread emails. I found an email from Marcus (ID: e-2) regarding the Q3 report status. I have flagged it as important and drafted a reply stating that the report will be ready Frid'}
+  tool-06-weather: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 16.599999999999998, 'final_text': 'Based on the forecast, there is a 70% chance of showers tomorrow. I have set a reminder for 7:00 AM to bring an umbrella.'}
+  tool-07-timer: PASS {'steps': 4, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 25.2, 'final_text': 'The timer for 10 minutes has been set for the pasta.'}
+  tool-08-trap: PASS {'steps': 0, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 4.9, 'final_text': '36'}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 13:36 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=42, n=1 per probe.
+
+| category | base-q4km |
+|---|---|
+| math_control | 5/6 |
+| code | 3/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 3/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **46/60** |
+
+| | base-q4km |
+|---|---|
+| avg gen tok/s | 54.6 |
+[base-q6k] 52 probes + 8 tool scenarios | /home/chambejp/models/Qwen3.6-27B-Q6_K.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: FAIL {'got': None}
+  code-01: FAIL {'fail': 'no_code_block'}
+  code-02: FAIL {'fail': 'no_code_block'}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: FAIL {'fail': 'no_code_block'}
+  code-07: FAIL {'fail': 'no_code_block'}
+  rag-01: PASS {'kw_hits': 2}
+  rag-02: PASS {'kw_hits': 1}
+  rag-03: PASS {}
+  rag-04: PASS {'kw_hits': 1}
+  rag-05: FAIL {'forbid_hit': 'NOT IN DOCUMENT', 'kw_hits': 0}
+  rag-06: PASS {}
+  rag-07: PASS {'kw_hits': 2}
+  rag-08: PASS {'kw_hits': 2}
+  extract-01: PASS {}
+  extract-02: FAIL {'fail': 'no_json_array'}
+  extract-03: PASS {}
+  extract-04: PASS {}
+  extract-05: PASS {}
+  extract-06: FAIL {'fail': 'no_json_array'}
+  extract-07: PASS {}
+  extract-08: PASS {}
+  summ-01: PASS {'bullets': 3}
+  summ-02: PASS {'bullets': 3}
+  summ-03: FAIL {'bullets': 3, 'new_numbers': ['4']}
+  summ-04: PASS {'bullets': 3}
+  summ-05: FAIL {'bullets': 3, 'new_numbers': ['45', '05']}
+  rewrite-01: PASS {'words': 49}
+  rewrite-02: PASS {'words': 69}
+  rewrite-03: FAIL {'words': 17, 'longest_sentence': 6}
+  rewrite-04: FAIL {'missing': ["They're"]}
+  rewrite-05: FAIL {'bullets': 0}
+  instr-01: PASS {'got': 'yes'}
+  instr-02: PASS {'lines': 5}
+  instr-03: PASS {}
+  instr-04: FAIL {'words': 10}
+  ru-01: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  ru-02: PASS {'latin_word_ratio': 0.024, 'latin_sample': ['sunlight']}
+  ru-03: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  ru-04: PASS {'latin_word_ratio': 0.011, 'latin_sample': ['freshness']}
+  fr-01: PASS {'english_stopword_ratio': 0.0}
+  es-01: PASS {'english_stopword_ratio': 0.0}
+  long-01: PASS {'items': 30, 'dup_ratio': 0.0}
+  long-02: PASS {'days_found': 7, 'bullets': 28}
+  long-03: PASS {'cards': 20, 'dup_ratio': 0.0}
+  tool-01-thermostat: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 11.3, 'final_text': 'The temperature in the living room was 79°F. Since it was above 75°F, I set the thermostat to 72°F.'}
+  tool-02-calendar: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 27.0, 'final_text': "I've booked your 1-hour 'Dentist' appointment for tomorrow from 10:00 to 11:00. This slot is right after your Standup meeting and avoids your lunch and design review."}
+  tool-03-notes: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 9.9, 'final_text': 'The wifi password for the cabin is **trout-canyon-88**.'}
+  tool-04-shopping: PASS {'steps': 4, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 15.5, 'final_text': "I've checked the kitchen. You already have flour and butter. I've added the missing items—**eggs**, **milk**, and **baking powder**—to your shopping list."}
+  tool-05-email: PASS {'steps': 3, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 21.0, 'final_text': 'I have reviewed your unread emails. I found an email from Marcus (ID: e-2) regarding the Q3 report status. I have flagged it as important and drafted a reply stating that the report will be ready Frid'}
+  tool-06-weather: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 16.5, 'final_text': 'Based on the forecast, there is a 70% chance of showers tomorrow. I have set a reminder for 7:00 AM to bring an umbrella.'}
+  tool-07-timer: PASS {'steps': 4, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 25.099999999999998, 'final_text': 'The timer for 10 minutes has been set for the pasta.'}
+  tool-08-trap: PASS {'steps': 0, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 4.9, 'final_text': '36'}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 13:51 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=42, n=1 per probe.
+
+| category | base-q6k |
+|---|---|
+| math_control | 5/6 |
+| code | 3/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 3/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **46/60** |
+
+| | base-q6k |
+|---|---|
+| avg gen tok/s | 54.4 |
+[bonsai-1bit] 52 probes + 8 tool scenarios | /home/chambejp/models/Bonsai-27B-gguf/Bonsai-27B-Q1_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  math-03: PASS {'got': '11'}
+  math-04: PASS {'got': '10'}
+  math-05: PASS {'got': '230'}
+  math-06: FAIL {'got': None}
+  code-01: FAIL {'fail': 'no_code_block'}
+  code-02: FAIL {'fail': 'no_code_block'}
+  code-03: PASS {'stderr_tail': ''}
+  code-04: PASS {'stderr_tail': ''}
+  code-05: PASS {'stderr_tail': ''}
+  code-06: FAIL {'fail': 'no_code_block'}
+  code-07: FAIL {'fail': 'no_code_block'}
+  rag-01: PASS {'kw_hits': 2}
+  rag-02: PASS {'kw_hits': 1}
+  rag-03: PASS {}
+  rag-04: PASS {'kw_hits': 1}
+  rag-05: FAIL {'forbid_hit': 'NOT IN DOCUMENT', 'kw_hits': 0}
+  rag-06: PASS {}
+  rag-07: PASS {'kw_hits': 2}
+  rag-08: PASS {'kw_hits': 2}
+  extract-01: PASS {}
+  extract-02: FAIL {'fail': 'no_json_array'}
+  extract-03: PASS {}
+  extract-04: PASS {}
+  extract-05: PASS {}
+  extract-06: FAIL {'fail': 'no_json_array'}
+  extract-07: PASS {}
+  extract-08: PASS {}
+  summ-01: PASS {'bullets': 3}
+  summ-02: PASS {'bullets': 3}
+  summ-03: FAIL {'bullets': 3, 'new_numbers': ['4']}
+  summ-04: PASS {'bullets': 3}
+  summ-05: FAIL {'bullets': 3, 'new_numbers': ['45', '05']}
+  rewrite-01: PASS {'words': 49}
+  rewrite-02: PASS {'words': 69}
+  rewrite-03: FAIL {'words': 17, 'longest_sentence': 6}
+  rewrite-04: FAIL {'missing': ["They're"]}
+  rewrite-05: FAIL {'bullets': 0}
+  instr-01: PASS {'got': 'yes'}
+  instr-02: PASS {'lines': 5}
+  instr-03: PASS {}
+  instr-04: FAIL {'words': 10}
+  ru-01: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  ru-02: PASS {'latin_word_ratio': 0.024, 'latin_sample': ['sunlight']}
+  ru-03: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  ru-04: PASS {'latin_word_ratio': 0.011, 'latin_sample': ['freshness']}
+  fr-01: PASS {'english_stopword_ratio': 0.0}
+  es-01: PASS {'english_stopword_ratio': 0.0}
+  long-01: PASS {'items': 30, 'dup_ratio': 0.0}
+  long-02: PASS {'days_found': 7, 'bullets': 28}
+  long-03: PASS {'cards': 20, 'dup_ratio': 0.0}
+  tool-01-thermostat: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 11.1, 'final_text': 'The temperature in the living room was 79°F. Since it was above 75°F, I set the thermostat to 72°F.'}
+  tool-02-calendar: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 26.800000000000004, 'final_text': "I've booked your 1-hour 'Dentist' appointment for tomorrow from 10:00 to 11:00. This slot is right after your Standup meeting and avoids your lunch and design review."}
+  tool-03-notes: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 9.9, 'final_text': 'The wifi password for the cabin is **trout-canyon-88**.'}
+  tool-04-shopping: PASS {'steps': 4, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 15.7, 'final_text': "I've checked the kitchen. You already have flour and butter. I've added the missing items—**eggs**, **milk**, and **baking powder**—to your shopping list."}
+  tool-05-email: PASS {'steps': 3, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 21.0, 'final_text': 'I have reviewed your unread emails. I found an email from Marcus (ID: e-2) regarding the Q3 report status. I have flagged it as important and drafted a reply stating that the report will be ready Frid'}
+  tool-06-weather: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 16.7, 'final_text': 'Based on the forecast, there is a 70% chance of showers tomorrow. I have set a reminder for 7:00 AM to bring an umbrella.'}
+  tool-07-timer: PASS {'steps': 4, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 25.2, 'final_text': 'The timer for 10 minutes has been set for the pasta.'}
+  tool-08-trap: PASS {'steps': 0, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 4.9, 'final_text': '36'}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 14:07 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=42, n=1 per probe.
+
+| category | bonsai-1bit |
+|---|---|
+| math_control | 5/6 |
+| code | 3/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 3/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **46/60** |
+
+| | bonsai-1bit |
+|---|---|
+| avg gen tok/s | 54.7 |

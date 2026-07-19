@@ -1,0 +1,39 @@
+--no-conversation is not supported by llama-cli
+please use llama-completion instead
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/- 
+
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b9595-79697f23a
+model      : Bonsai-27B-Q1_0.gguf
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+> List three uses for a Raspberry Pi.
+
+| [Start thinking]
+Here's a thinking process:
+
+1.  **Understand User Request:** The user asks for "three uses for a Raspberry Pi." This is a straightforward, factual question requiring a concise list of three common/practical applications of the Raspberry Pi.
+
+2.  **Identify Key Constraints:** 
+   - Must
+
+[ Prompt: 36.1 t/s | Generation: 14.1 t/s ]
+
+Exiting...

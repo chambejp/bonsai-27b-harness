@@ -1,0 +1,84 @@
+[bonsai-ternary] 18 probes + 2 tool scenarios | /home/chambejp/models/Ternary-Bonsai-27B-gguf/Ternary-Bonsai-27B-Q2_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  code-01: FAIL {'fail': 'no_code_block'}
+  code-02: FAIL {'fail': 'no_code_block'}
+  rag-01: PASS {'kw_hits': 2}
+  rag-02: PASS {'kw_hits': 1}
+  extract-01: PASS {}
+  extract-02: FAIL {'fail': 'no_json_array'}
+  summ-01: PASS {'bullets': 3}
+  summ-02: PASS {'bullets': 3}
+  rewrite-01: PASS {'words': 49}
+  rewrite-02: PASS {'words': 88}
+  instr-01: PASS {'got': 'yes'}
+  instr-02: PASS {'lines': 5}
+  ru-01: PASS {'latin_word_ratio': 0.031, 'latin_sample': ['TV']}
+  ru-02: PASS {'latin_word_ratio': 0.0, 'latin_sample': []}
+  long-01: PASS {'items': 30, 'dup_ratio': 0.0}
+  long-02: PASS {'days_found': 7, 'bullets': 28}
+  tool-01-thermostat: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 10.2, 'final_text': 'The current temperature in the living room is 79°F. Since this is above 75°F, I have set the thermostat to 72°F.'}
+  tool-02-calendar: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 19.9, 'final_text': "I've checked your calendar and found a free slot right after your standup meeting. I've booked your 'Dentist' appointment for tomorrow from **10:00 to 11:00**.\n\nHere's your full schedule for tomorrow:"}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 19:36 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=42, n=1 per probe.
+
+| category | bonsai-ternary |
+|---|---|
+| math_control | 6/6 |
+| code | 5/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 4/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 2/3 |
+| tool_loop | 8/8 |
+| **total** | **49/60** |
+
+| | bonsai-ternary |
+|---|---|
+| avg gen tok/s | 45.0 |
+[bonsai-1bit] 18 probes + 2 tool scenarios | /home/chambejp/models/Bonsai-27B-gguf/Bonsai-27B-Q1_0.gguf
+  math-01: PASS {'got': '8'}
+  math-02: PASS {'got': '900'}
+  code-01: FAIL {'fail': 'no_code_block'}
+  code-02: PASS {'stderr_tail': ''}
+  rag-01: PASS {'kw_hits': 2}
+  rag-02: PASS {'kw_hits': 1}
+  extract-01: PASS {}
+  extract-02: FAIL {'fail': 'no_json_array'}
+  summ-01: PASS {'bullets': 3}
+  summ-02: PASS {'bullets': 3}
+  rewrite-01: PASS {'words': 53}
+  rewrite-02: PASS {'words': 74}
+  instr-01: PASS {'got': 'yes'}
+  instr-02: PASS {'lines': 5}
+  ru-01: PASS {'latin_word_ratio': 0.025, 'latin_sample': ['wishes']}
+  ru-02: PASS {'latin_word_ratio': 0.05, 'latin_sample': ['sunlight', 'violet', 'gases']}
+  long-01: FAIL {'items': 30, 'dup_ratio': 0.2}
+  long-02: PASS {'days_found': 7, 'bullets': 28}
+  tool-01-thermostat: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 11.3, 'final_text': 'The temperature in the living room was 79°F, so I set the thermostat to 72°F.'}
+  tool-02-calendar: PASS {'steps': 2, 'bad_json_args': 0, 'unknown_tool': 0, 'wall_s': 17.3, 'final_text': "I've booked your 1-hour 'Dentist' appointment for tomorrow from 10:00 to 11:00. This slot is right after your Standup meeting and avoids your lunch and design review."}
+# Bonsai 27B break-point harness — results
+
+Generated 2026-07-18 19:41 UTC. Same prompts, same V100 32GB, same engine (PrismML llama.cpp fork), sampling T=0.7 seed=42, n=1 per probe.
+
+| category | bonsai-1bit |
+|---|---|
+| math_control | 5/6 |
+| code | 4/7 |
+| rag_qa | 7/8 |
+| extract_json | 6/8 |
+| summarize | 3/5 |
+| rewrite | 2/5 |
+| instruction | 3/4 |
+| multilingual | 6/6 |
+| longgen | 3/3 |
+| tool_loop | 8/8 |
+| **total** | **47/60** |
+
+| | bonsai-1bit |
+|---|---|
+| avg gen tok/s | 54.7 |
